@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HEAT - Climate Change Awareness</title>
+  <link rel="stylesheet" href="R.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-content">
+    <a href="#home" class="logo">
+      <img src="LOGO.jpg" alt="HEAT Logo" class="logo-image">
+      <div class="logo-text">
+        <div class="logo-main">HEAT</div>
+        <div class="logo-subtitle">Helping Earth Achieve Transformation</div>
+      </div>
+    </a>
+    
+    <!-- Mobile Menu Toggle Button -->
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </button>
+    
+    <nav id="mainNav">
+      <ul>
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#mission" onclick="closeMenu()">Mission</a></li>
+        <li><a href="#impact" onclick="closeMenu()">Impact</a></li>
+        <li><a href="#solutions" onclick="closeMenu()">Solutions</a></li>
+        <li><a href="#donate" onclick="closeMenu()">Donate</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Growing a Greener Future</h1>
+      <p>Join us in the fight against climate change. Together, we can create a sustainable world for future generations through education, action, and community.</p>
+      <div class="hero-buttons">
+        <a href="#mission" class="btn-primary">JOIN THE MISSION</a>
+        <a href="#impact" class="btn-secondary">LEARN MORE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE CARDS -->
+  <section class="features">
+    <div class="features-container">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-seedling"></i>
+        </div>
+        <h3>Sustainable Farming</h3>
+        <p>We support organic and regenerative agricultural practices that heal our planet while feeding communities.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <h3>Community Education</h3>
+        <p>Empowering communities with knowledge about climate change, sustainable practices, and environmental stewardship.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">
+          <i class="fas fa-tree"></i>
+        </div>
+        <h3>Reforestation Projects</h3>
+        <p>Planting trees and restoring ecosystems to combat climate change and preserve biodiversity for future generations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIMATE SCIENCE VIDEOS -->
+  <section id="solutions" class="videos">
+    <div class="videos-container">
+      <h2 class="section-title">Climate Science Explained</h2>
+      <p class="section-subtitle">Watch short, informative videos from trusted scientific sources to understand climate change better</p>
+      
+      <div class="video-grid">
+        <!-- NASA Climate Video -->
+        <div class="video-card" onclick="openVideo('x1SgmFa0r04')">
+          <div class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/x1SgmFa0r04/maxresdefault.jpg" alt="NASA Climate">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <span class="video-source">NASA</span>
+            <h3>Climate Change: Evidence & Causes</h3>
+            <p>NASA explains the science behind climate change with data and evidence.</p>
+          </div>
+        </div>
+
+        <!-- National Geographic -->
+        <div class="video-card" onclick="openVideo('dcBXmj7nLIw')">
+          <div class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/dcBXmj7nLIw/maxresdefault.jpg" alt="Nat Geo Climate">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <span class="video-source">National Geographic</span>
+            <h3>Climate 101: Causes and Effects</h3>
+            <p>Understanding the causes and effects of our changing climate.</p>
+          </div>
+        </div>
+
+        <!-- BBC Earth -->
+        <div class="video-card" onclick="openVideo('G4H1N_yXBiA')">
+          <div class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/G4H1N_yXBiA/maxresdefault.jpg" alt="BBC Earth">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <span class="video-source">BBC Earth</span>
+            <h3>Seven Facts About Climate Change</h3>
+            <p>BBC Earth presents key facts everyone should know about climate change.</p>
+          </div>
+        </div>
+
+        <!-- TED Talk -->
+        <div class="video-card" onclick="openVideo('u7ZYKMbuGBQ')">
+          <div class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/u7ZYKMbuGBQ/maxresdefault.jpg" alt="TED Climate">
+            <div class="play-button">▶</div>
+          </div>
+          <div class="video-info">
+            <span class="video-source">TED</span>
+            <h3>The Most Important Thing You Can Do</h3>
+            <p>Climate scientist explains what we can do to fight climate change.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION SECTION -->
+  <section id="mission" class="mission">
+    <div class="mission-container">
+      <div class="mission-image">
+        <img src="antoine-giret-7_TSzqJms4w-unsplash.jpg" alt="Climate Action">
+      </div>
+      <div class="mission-content">
+        <h2>Our Mission: Helping Earth Achieve Transformation</h2>
+        <p>At HEAT, we believe agriculture is a strong ally in the fight against climate change. Through sustainable practices and community empowerment, we're building a future where food production heals rather than harms our planet.</p>
+        <ul>
+          <li>Promoting organic and regenerative farming methods</li>
+          <li>Reducing carbon emissions through sustainable agriculture</li>
+          <li>Educating farmers and communities worldwide</li>
+          <li>Supporting local food systems and biodiversity</li>
+          <li>Creating climate-resilient communities</li>
+        </ul>
+        <a href="#donate" class="btn-primary" style="display: inline-block; margin-top: 20px;">SUPPORT OUR WORK</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS SECTION -->
+  <section class="stats">
+    <div class="stats-container">
+      <div class="stat-item">
+        <div class="stat-number">1.2°C</div>
+        <div class="stat-label">Global Warming vs. Pre-Industrial</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">13%</div>
+        <div class="stat-label">Arctic Ice Lost Per Decade</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">24%</div>
+        <div class="stat-label">CO₂ from Transport</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">2030</div>
+        <div class="stat-label">Deadline to Halve Emissions</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="impact" class="impact">
+    <div class="impact-container">
+      <h2 class="section-title">Our Impact on Climate Change</h2>
+      
+      <div class="carousel-wrapper">
+        <div class="impact-carousel">
+          <div class="impact-card">
+            <img src="william-bossen-Q1js5z4tKLA-unsplash.jpg" alt="Melting Ice">
+            <div class="impact-card-content">
+              <h3>Environmental Changes</h3>
+              <p>Climate change is causing rapid melting of glaciers, rising sea levels, and extreme weather events. We're working to slow these changes through direct action and education.</p>
+            </div>
+          </div>
+
+          <div class="impact-card">
+            <img src="sophia-simoes-WDbJNWeKvUo-unsplash.jpg" alt="Ocean Impact">
+            <div class="impact-card-content">
+              <h3>Ocean Ecosystems</h3>
+              <p>Rising temperatures threaten marine life and coral reefs. Our initiatives support ocean conservation and sustainable fishing practices.</p>
+            </div>
+          </div>
+
+          <div class="impact-card">
+            <img src="mariola-grobelska-Iy9YSY0tbS0-unsplash.jpg" alt="Communities">
+            <div class="impact-card-content">
+              <h3>Vulnerable Communities</h3>
+              <p>Climate change disproportionately affects vulnerable populations. We provide resources and education to help communities adapt and thrive.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <div class="carousel-controls">
+        <button class="carousel-btn" onclick="slideImpact('left')">‹</button>
+        <button class="carousel-btn" onclick="slideImpact('right')">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONATION SECTION -->
+  <section id="donate" class="donation">
+    <div class="donation-container">
+      <h2>🌍 Support Climate Action</h2>
+      <p class="donation-subtitle">Every donation helps us plant seeds of change. Support trusted organizations fighting climate change and building sustainable futures.</p>
+
+      <div class="org-grid">
+        <a href="https://www.worldwildlife.org/" target="_blank" class="org-card">
+          <div class="org-icon">🐾</div>
+          <h3>World Wildlife Fund</h3>
+          <p>Protecting endangered species and their habitats worldwide</p>
+        </a>
+
+        <a href="https://www.greenpeace.org/philippines/" target="_blank" class="org-card">
+          <div class="org-icon">🍃</div>
+          <h3>Greenpeace</h3>
+          <p>Campaigning to protect and conserve the environment</p>
+        </a>
+
+        <a href="https://www.nature.org/" target="_blank" class="org-card">
+          <div class="org-icon">🌲</div>
+          <h3>The Nature Conservancy</h3>
+          <p>Conserving lands and waters on which all life depends</p>
+        </a>
+
+        <a href="https://www.conservation.org/" target="_blank" class="org-card">
+          <div class="org-icon">🌍</div>
+          <h3>Conservation International</h3>
+          <p>Protecting nature for the benefit of humanity</p>
+        </a>
+      </div>
+
+      <p class="donation-footer">These trusted organizations are dedicated to climate action and environmental conservation.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <p><strong>© 2025 HEAT - Helping Earth Achieve Transformation</strong></p>
+      <p>Created by: Kenneth S. Añes, Andrea Briones, Princess Harbbie M. Mejos</p>
+      <p style="margin-top: 20px;"><a href="#home">Back to Top</a></p>
+    </div>
+  </footer>
+
+  <!-- VIDEO MODAL -->
+  <div id="videoModal" class="video-modal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeVideo()">×</button>
+      <iframe id="videoFrame" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script src="R.js"></script>
+</body>
+</html>
